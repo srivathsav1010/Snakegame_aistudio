@@ -7,6 +7,7 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/f0fd83a3-93fe-43c3-b213-4de6940d1e45
+host:https://neon-snake-beats-282836384607.us-west1.run.app
 
 ## Run Locally
 
